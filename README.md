@@ -1,6 +1,6 @@
 # penej
 
-penej grew out of a script I kept copying between projects to handle array fix in JSON documents.
+penej now covers gopunab, favaniz and pozosos, and it is still the one small tool for this job that is easy to read and test.
 
 penej: compact json utility for array fix (typescript)
 
