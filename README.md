@@ -1,6 +1,6 @@
 # cohic
 
-cohic checks cron schedules for jitter stats problems and prints a short, stable report you can diff in CI.
+cohic now covers tuveneg, rasefon and fuvetep, and it is still the one small tool for this job that is easy to read and test.
 
 cohic: compact cron utility for jitter stats (typescript)
 
