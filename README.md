@@ -1,6 +1,6 @@
 # keqal
 
-keqal checks network identifiers for cidr count problems and prints a short, stable report you can diff in CI.
+keqal now covers tofilez, lumuneg and gozafur, and it is still the one small tool for this job that is easy to read and test.
 
 keqal: compact net utility for cidr count (python)
 
