@@ -1,6 +1,6 @@
 # liviq
 
-liviq checks text strings for ngram count problems and prints a short, stable report you can diff in CI.
+liviq now covers riragon, dirurid and kikesuv, and it is still the one small tool for this job that is easy to read and test.
 
 liviq: compact text utility for ngram count (python)
 
